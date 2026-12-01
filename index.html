@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>Malek Haroun – Photography, Presets & Courses</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="cur" id="cur"></div>
+<header><div class="wrap"><nav>
+<a class="logo" href="#top">M<span class="gold">H~Studio</span></a>
+<ul><li><a href="#work">Work</a></li><li><a href="#presets">Presets</a></li><li><a href="#courses">Courses</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul>
+<div class="navr"><div class="lang" role="group" aria-label="Language"><button data-l="en" aria-pressed="true">EN</button><button data-l="hu" aria-pressed="false">HU</button><button data-l="ar" aria-pressed="false">AR</button></div><button class="cartbtn" id="openCart" aria-label="Open cart">Cart<b id="count">0</b></button></div>
+</nav></div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+<div>
+<span class="badge">Photography · Presets · Courses</span>
+<h1>Light, shaped with intention.</h1>
+<p>Photographer based in Hungary. Browse my work, then learn the editing behind it with Lightroom presets and courses made for photographers here.</p>
+<div class="cta"><a class="btn solid" href="#presets">Shop presets</a><a class="btn" href="#courses">View courses</a></div>
+</div>
+<div>
+<div class="ba" id="ba" style="--p:50%">
+<img class="layer before" id="imgB" alt="Before: flat edit"><img class="layer after" id="imgA" alt="After: finished edit">
+<div class="handle"></div>
+<span class="tag l">Before</span><span class="tag r">With Malek presets</span>
+<input type="range" min="0" max="100" value="50" id="baR" aria-label="Compare before and after">
+</div>
+<p class="bacap">Drag to compare a flat starting point with the finished edit.</p>
+</div>
+</div></section>
+
+<div class="film" aria-hidden="true"><div class="track" id="track"></div></div>
+<section id="studio"><div class="wrap cam-wrap">
+<div><h2>Every frame, <em>engineered.</em></h2>
+<p class="lead">Move your cursor over the camera, or tap it to take a shot. It is how I approach every portrait: light first, then composition, then the edit.</p>
+<div class="chips"><span>Natural light</span><span>Editorial portraits</span><span>Lightroom workflow</span></div>
+<button class="btn solid" id="snapBtn">Press the shutter</button><span class="cnt">Frames<b id="cnt">000</b></span></div>
+<div class="stage" id="stage" role="img" aria-label="Interactive 3D camera"><div class="cam" id="cam"></div><div class="flash" id="flash"></div></div>
+</div></section>
+<section id="work"><div class="wrap">
+<h2>Selected work</h2>
+<p class="lead">Portraits shot in natural and available light, and graded with the same tools I teach.</p>
+<div class="filters" id="filters">
+<button aria-pressed="true" data-f="all">All</button><button aria-pressed="false" data-f="Editorial">Editorial</button><button aria-pressed="false" data-f="Outdoor">Outdoor</button><button aria-pressed="false" data-f="Black &amp; white">Black &amp; white</button><button aria-pressed="false" data-f="Graduation">Graduation</button>
+</div>
+<div class="grid" id="grid"></div>
+</div></section>
+
+<section id="presets" class="alt"><div class="wrap">
+<h2>Lightroom presets</h2>
+<p class="lead">Instant downloads for Lightroom Classic and Mobile. Prices in Hungarian forint, including VAT.</p>
+<div class="cards" id="presetCards"></div>
+</div></section>
+
+<section id="courses"><div class="wrap">
+<h2>Courses</h2>
+<p class="lead">Learn to shoot and edit with a clear method. Lessons are in English, with Hungarian support on request.</p>
+<div id="courseList"></div>
+</div></section>
+
+<section id="about" class="alt"><div class="wrap about">
+<div class="portrait"><img src="images/malek.jpg" alt="Malek Haroun on a boat at sunset" loading="lazy"></div>
+<div>
+<h2>Hi, I’m Malek.</h2>
+<p class="lead" style="margin-bottom:0">I’m a photographer who cares about quiet light, honest colour and a calm editing workflow. I built these presets and courses so you can reach a finished, consistent look without hours of guesswork.</p>
+<div class="stats"><div><b>12</b><small>Preset packs</small></div><div><b>3</b><small>Courses</small></div><div><b>HU</b><small>Based in Hungary</small></div></div>
+</div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<h2>Work with me</h2>
+<p class="lead">Questions about a course, a custom preset or a shoot? Send a message and I’ll reply by email.</p>
+<form id="form">
+<input type="text" id="fn" placeholder="Your name" required aria-label="Your name">
+<input type="email" id="fe" placeholder="Your email" required aria-label="Your email">
+<select id="ft" aria-label="Topic"><option value="Preset question">Preset question</option><option value="Course question">Course question</option><option value="Photo shoot">Photo shoot</option><option value="Something else">Something else</option></select>
+<textarea id="fm" rows="4" placeholder="Your message" required aria-label="Your message"></textarea>
+<div><button class="btn solid" type="submit">Send message</button></div>
+</form>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<span>© 2026 Malek <span class="gold">Haroun</span></span>
+<span><a href="https://instagram.com/malalik.ooo" target="_blank" rel="noopener">Instagram @malalik.ooo</a> &nbsp;|&nbsp; <a href="mailto:malikharoun.business@gmail.com">malikharoun.business@gmail.com</a></span>
+</div></footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo preview"><button class="x" id="lbx" aria-label="Close">✕</button><img id="lbi" alt=""><p id="lbc"></p></div>
+
+<aside class="drawer" id="drawer" aria-label="Cart">
+<button class="x" id="closeCart" aria-label="Close cart">✕</button>
+<h3>Your cart</h3>
+<div class="items" id="items"></div>
+<div class="tot"><span>Total</span><span id="total">0 Ft</span></div>
+<button class="btn solid" id="checkout">Request order by email</button>
+<p class="note">Orders are confirmed by email. Payment is arranged with Malek directly.</p>
+</aside>
+
+<script src="js/main.js"></script>
+<script src="js/i18n.js"></script>
+</body>
+</html>
